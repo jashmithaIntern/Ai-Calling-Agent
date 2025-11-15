@@ -1,0 +1,105 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>AuraVoice - AI Calling Agent</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+  <style>
+    body {
+      background-color: #0c0a18;
+      color: #ffffff;
+      font-family: sans-serif;
+    }
+    
+    @keyframes pan-horizontal {
+      0% { transform: translateX(0%); }
+      100% { transform: translateX(-50%); }
+    }
+    .animate-pan-horizontal { animation: pan-horizontal linear infinite; }
+
+    @keyframes fade-in-up {
+      from { opacity: 0; transform: translateY(20px); }
+      to { opacity: 1; transform: translateY(0); }
+    }
+    .animate-fade-in-up { animation: fade-in-up 0.8s ease-out forwards; }
+
+    @keyframes flip-in {
+      from { transform: rotateY(-180deg); }
+      to { transform: rotateY(0deg); }
+    }
+
+    @keyframes float {
+      0%, 100% { transform: translateY(0); }
+      50% { transform: translateY(-10px); }
+    }
+
+    @keyframes spin-cube {
+      from { transform: rotateX(-20deg) rotateY(30deg); }
+      to { transform: rotateX(-20deg) rotateY(390deg); }
+    }
+    .animate-spin-cube { animation: spin-cube 15s linear infinite; }
+
+    @keyframes scroll-logos {
+      from { transform: translateX(0); }
+      to { transform: translateX(-50%); }
+    }
+    .animate-scroll-logos { animation: scroll-logos 40s linear infinite; }
+
+    @keyframes voice-wave {
+      0%, 100% { transform: scaleY(0.5); opacity: 0.7; }
+      50% { transform: scaleY(1); opacity: 1; }
+    }
+
+    @keyframes flow-line {
+      to {
+          stroke-dashoffset: 0;
+      }
+    }
+    .animate-flow-line { animation: flow-line 2s ease-out forwards; }
+
+    @keyframes soundwave-pulse {
+      0%, 100% { transform: scaleY(0.6); }
+      50% { transform: scaleY(1); }
+    }
+    .anim-soundwave path {
+        transform-origin: center;
+        animation: soundwave-pulse 1.2s ease-in-out infinite;
+    }
+    .anim-soundwave path:nth-of-type(1) { animation-delay: 0.1s; }
+    .anim-soundwave path:nth-of-type(2) { animation-delay: 0.2s; }
+    .anim-soundwave path:nth-of-type(3) { animation-delay: 0s; }
+    .anim-soundwave path:nth-of-type(4) { animation-delay: 0.3s; }
+    .anim-soundwave path:nth-of-type(5) { animation-delay: 0.15s; }
+
+
+    @keyframes icon-pulse {
+      0%, 100% { transform: scale(1); }
+      50% { transform: scale(1.1); }
+    }
+
+    .anim-cluster circle {
+        transform-origin: center;
+        animation: icon-pulse 2s ease-in-out infinite;
+    }
+    .anim-cluster circle:nth-of-type(1) { animation-delay: 0.2s; }
+    .anim-cluster circle:nth-of-type(2) { animation-delay: 0s; }
+    .anim-cluster circle:nth-of-type(3) { animation-delay: 0.4s; }
+
+  </style>
+<link rel="stylesheet" href="/index.css">
+</head>
+<body>
+  <div id="root"></div>
+  <script type="importmap">
+    {
+      "imports": {
+        "react": "https://aistudiocdn.com/react@^19.2.0",
+        "react-dom/": "https://aistudiocdn.com/react-dom@^19.2.0/",
+        "react/": "https://aistudiocdn.com/react@^19.2.0/"
+      }
+    }
+  </script>
+  <script type="module" src="/index.tsx"></script>
+</body>
+</html>
